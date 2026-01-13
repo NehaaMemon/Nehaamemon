@@ -25,8 +25,12 @@
 ## 📊 GitHub Stats (animated widgets)
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maurodesouza&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=maurodesouza&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+  <img src="https://raw.githubusercontent.com/cheehwatang/cheehwatang/output/github-snake.svg#00FC58#gh-light-mode-only" alt="GitHub Stats" height="170" />
+ <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NehaaMemon&layout=compact&theme=tokyonight&hide_border=false" alt="Languages" height="180" /> -->
+
+
+
+
 </div>
 
 
@@ -42,7 +46,7 @@
 ---
 
 ## 🚀 Tech Stack
-**Front-end:** HTML5, CSS3, Bootstrap, JavaScript  
+**Front-end:** HTML5, CSS3, Bootstrap, JavaScript , React
 **Back-end:** PHP, Laravel  
 **DB / Tools:** MySQL, SQL, Laragon, XAMPP  
 **Others:** Git, GitHub
